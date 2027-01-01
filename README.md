@@ -20,7 +20,7 @@ Bu projenin temel amacı, hareket kısıtlılığı yaşayan bireylerin çevrese
 - **Engelden Kaçma Otonomisi:** HC-SR04 ultrasonik sensörü ile 15 cm altındaki engellerin tespiti; engel algılandığında motorlar durdurulur ve arayüze anlık uyarı gönderilir.
 - **Yumuşak Hareket Algoritması (Smooth Kinematics):** Servo motorların ani akım çekmesini ve mekanik hasar görmesini önlemek amacıyla `yumusakHareket` fonksiyonu ile kademeli açı geçişleri.
 - **Güç Tasarrufu:** Robot durur pozisyondayken PWM sinyalleri kesilerek motorlar serbest bırakılır (`motorlariSerbestBirak`), böylece aşırı ısınma ve gereksiz güç tüketimi önlenir.
-- **Kullanıcı Arayüzü (GUI):** Python `Tkinter` ve `Bleak` kütüphaneleriyle geliştirilmiş, klavye kısayollarını `(W, A, S, X)` destekleyen asenkron masaüstü kontrol yazılımı.
+- **Kullanıcı Arayüzü (GUI):** Python `Tkinter` ve `Bleak` kütüphaneleriyle geliştirilmiş, klavye kısayollarını `(W: İleri, S: Geri, X: Dur)` destekleyen asenkron masaüstü kontrol yazılımı.
 
 ## Donanım Gereksinimleri
 
@@ -88,7 +88,7 @@ python controller.py
 ```
 
 ### 4. Robota Bağlanma ve Kontrol
-Arayüz açıldığında **"Bluetooth ile Robota Bağlan"** butonuna tıklayarak eşleşmeyi tamamlayın. Klavye kısayolları `(W, A, S, X)` veya ekrandaki butonlar aracılığıyla robotu kontrol edebilirsiniz.
+Arayüz açıldığında **"Bluetooth ile Robota Bağlan"** butonuna tıklayarak eşleşmeyi tamamlayın. Klavye kısayolları `(W: İleri, S: Geri, X: Dur)` veya ekrandaki butonlar aracılığıyla robotu kontrol edebilirsiniz.
 
 ## Proje Ekibi
 
