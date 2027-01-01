@@ -1,1 +1,21 @@
+# macOS
+.DS_Store
+._*
 
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+
+# Arduino / ESP32 derleme çıktıları
+build/
+*.hex
+*.bin
+*.elf
+
+# Editör / IDE
+.vscode/
+.idea/
