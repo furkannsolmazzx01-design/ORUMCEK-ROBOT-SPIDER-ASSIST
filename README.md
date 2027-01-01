@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/dort_bacak2.jpeg" alt="SPIDER ASSIST - Dört Bacaklı Robot" width="700">
+  <img src="docs/dort_bacak_crop.jpeg" alt="SPIDER ASSIST - Dört Bacaklı Robot" width="700">
 </p>
 
 # SPIDER ASSIST (Dört Bacaklı Robot)
