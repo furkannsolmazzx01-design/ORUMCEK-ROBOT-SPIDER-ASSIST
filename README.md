@@ -1,4 +1,6 @@
-![SPIDER ASSIST - Dört Bacaklı Robot](docs/dort_bacak2.jpeg)
+<p align="center">
+  <img src="docs/dort_bacak2.jpeg" alt="SPIDER ASSIST - Dört Bacaklı Robot" width="700">
+</p>
 
 # SPIDER ASSIST (Dört Bacaklı Robot)
 
